@@ -5,9 +5,7 @@ import { ChatRequest } from '../domain/valueObjects/ChatRequest';
 import { InvalidRequestError, AppError } from '../../shared/errors';
 import { logger } from '../../config/logger';
 
-/**
- * Request validation schema for chat endpoint
- */
+
 const chatRequestSchema = z.object({
   userId: z.string().min(1, 'UserId is required'),
   question: z.string().min(1, 'Question is required'),
