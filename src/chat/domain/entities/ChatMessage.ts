@@ -1,7 +1,7 @@
 import { Entity, PrimaryGeneratedColumn, Column, CreateDateColumn } from 'typeorm';
 
 /**
- * Chat message entity representing a user's question and AI response
+//  * Chat message entity representing a user's question and Ai response
  */
 @Entity('chat_messages')
 export class ChatMessage {
@@ -10,6 +10,7 @@ export class ChatMessage {
 
   @Column({ type: 'varchar', length: 255, name: 'user_id' })
   userId!: string;
+  
 
   @Column({ type: 'text' })
   question!: string;
